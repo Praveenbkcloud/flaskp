@@ -23,19 +23,30 @@ docker compose up --build
 
 ## Docker Hub Images
 
-- `toto3107/assignment5-frontend`
-- `toto3107/assignment5-backend`
+- `praveenbk11/assignment5-frontend`
+- `praveenbk11/assignment5-backend`
+
+Profile: https://hub.docker.com/repositories/praveenbk11
 
 Build and push:
 
 ```bash
+cd 5
+docker login
+docker compose build
+docker compose push
+```
+
+Or build individually:
+
+```bash
 cd 5/frontend
-docker build -t toto3107/assignment5-frontend .
-docker push toto3107/assignment5-frontend
+docker build -t praveenbk11/assignment5-frontend .
+docker push praveenbk11/assignment5-frontend
 
 cd ../backend
-docker build -t toto3107/assignment5-backend .
-docker push toto3107/assignment5-backend
+docker build -t praveenbk11/assignment5-backend .
+docker push praveenbk11/assignment5-backend
 ```
 
 ## Run Locally (without Docker)

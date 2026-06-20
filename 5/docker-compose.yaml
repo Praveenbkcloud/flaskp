@@ -1,5 +1,6 @@
 services:
   backend:
+    image: praveenbk11/assignment5-backend:latest
     build: ./backend
     container_name: assignment5-backend
     ports:
@@ -8,6 +9,7 @@ services:
       - app-network
 
   frontend:
+    image: praveenbk11/assignment5-frontend:latest
     build: ./frontend
     container_name: assignment5-frontend
     ports:

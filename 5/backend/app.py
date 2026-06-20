@@ -3,6 +3,16 @@ from flask import Flask, request, render_template
 app = Flask(__name__)
 
 
+@app.route("/")
+def index():
+    return (
+        "<h1>Flask Backend (Assignment 5)</h1>"
+        "<p>This server handles form submissions at <code>/submit</code>.</p>"
+        "<p>Open the student form at "
+        "<a href='http://localhost:3000'>http://localhost:3000</a>.</p>"
+    )
+
+
 @app.route("/health")
 def health():
     return {"status": "ok"}
